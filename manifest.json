@@ -1,0 +1,522 @@
+[
+ {
+  "id": "little-prasad",
+  "section": "childhood",
+  "src": "img/childhood/little-prasad.jpg",
+  "thumb": "img/childhood/thumb/little-prasad.jpg",
+  "w": 1064,
+  "h": 1600,
+  "caption": "The little boy who started it all",
+  "original": "baby.jpeg"
+ },
+ {
+  "id": "first-year",
+  "section": "childhood",
+  "src": "img/childhood/first-year.jpg",
+  "thumb": "img/childhood/thumb/first-year.jpg",
+  "w": 463,
+  "h": 586,
+  "caption": "Those cheeks. That stare.",
+  "original": "first year baby.jpeg"
+ },
+ {
+  "id": "first-year-2",
+  "section": "childhood",
+  "src": "img/childhood/first-year-2.jpg",
+  "thumb": "img/childhood/thumb/first-year-2.jpg",
+  "w": 617,
+  "h": 458,
+  "caption": "Already looking like the boss of the house",
+  "original": "first yer.jpeg"
+ },
+ {
+  "id": "krishna",
+  "section": "childhood",
+  "src": "img/childhood/krishna.jpg",
+  "thumb": "img/childhood/thumb/krishna.jpg",
+  "w": 546,
+  "h": 818,
+  "caption": "Little Krishna at school",
+  "original": "krishn at school.jpeg"
+ },
+ {
+  "id": "hanuman",
+  "section": "childhood",
+  "src": "img/childhood/hanuman.jpg",
+  "thumb": "img/childhood/thumb/hanuman.jpg",
+  "w": 602,
+  "h": 815,
+  "caption": "Hanuman, mace and all",
+  "original": "school hanuman.jpeg"
+ },
+ {
+  "id": "school-turban",
+  "section": "childhood",
+  "src": "img/childhood/school-turban.jpg",
+  "thumb": "img/childhood/thumb/school-turban.jpg",
+  "w": 453,
+  "h": 619,
+  "caption": "Turban, jacket, full attitude",
+  "original": "school vent.jpeg"
+ },
+ {
+  "id": "school-event",
+  "section": "childhood",
+  "src": "img/childhood/school-event.jpg",
+  "thumb": "img/childhood/thumb/school-event.jpg",
+  "w": 545,
+  "h": 819,
+  "caption": "Dressed up for the school stage",
+  "original": "school event.jpeg"
+ },
+ {
+  "id": "school-group",
+  "section": "childhood",
+  "src": "img/childhood/school-group.jpg",
+  "thumb": "img/childhood/thumb/school-group.jpg",
+  "w": 661,
+  "h": 787,
+  "caption": "Somewhere in this crowd is our Prasad",
+  "original": "school image.jpeg"
+ },
+ {
+  "id": "three-boys",
+  "section": "childhood",
+  "src": "img/childhood/three-boys.jpg",
+  "thumb": "img/childhood/thumb/three-boys.jpg",
+  "w": 1100,
+  "h": 1600,
+  "caption": "Three little boys, best clothes on",
+  "original": "with na and a.jpeg"
+ },
+ {
+  "id": "with-abhi-da-kids",
+  "section": "childhood",
+  "src": "img/childhood/with-abhi-da-kids.jpg",
+  "thumb": "img/childhood/thumb/with-abhi-da-kids.jpg",
+  "w": 1200,
+  "h": 1600,
+  "caption": "Little days with Abhi Da",
+  "original": "with abhi daa.jpeg"
+ },
+ {
+  "id": "cousins-old",
+  "section": "cousins",
+  "src": "img/cousins/cousins-old.jpg",
+  "thumb": "img/cousins/thumb/cousins-old.jpg",
+  "w": 461,
+  "h": 556,
+  "caption": "The cousin gang, the early years",
+  "original": "cousins.jpeg"
+ },
+ {
+  "id": "teenage",
+  "section": "childhood",
+  "src": "img/childhood/teenage.jpg",
+  "thumb": "img/childhood/thumb/teenage.jpg",
+  "w": 551,
+  "h": 819,
+  "caption": "And then, the teenage years",
+  "original": "teenage.jpeg"
+ },
+ {
+  "id": "aai",
+  "section": "aai",
+  "src": "img/aai/aai.jpg",
+  "thumb": "img/aai/thumb/aai.jpg",
+  "w": 378,
+  "h": 443,
+  "caption": "With Aai",
+  "original": "aai.jpeg"
+ },
+ {
+  "id": "aai-selfie",
+  "section": "aai",
+  "src": "img/aai/aai-selfie.jpg",
+  "thumb": "img/aai/thumb/aai-selfie.jpg",
+  "w": 222,
+  "h": 218,
+  "caption": "Aai's boy",
+  "original": "aaai.jpeg"
+ },
+ {
+  "id": "diwali-surprise",
+  "section": "aai",
+  "src": "img/aai/diwali-surprise.jpg",
+  "thumb": "img/aai/thumb/diwali-surprise.jpg",
+  "w": 1307,
+  "h": 1078,
+  "caption": "Surprising Aai on Diwali",
+  "original": "diwali surprise aai.jpeg"
+ },
+ {
+  "id": "abhi-aai",
+  "section": "aai",
+  "src": "img/aai/abhi-aai.jpg",
+  "thumb": "img/aai/thumb/abhi-aai.jpg",
+  "w": 1280,
+  "h": 852,
+  "caption": "With Aai and Abhi Da",
+  "original": "abhi n aai.jpeg"
+ },
+ {
+  "id": "papa-blessing",
+  "section": "papa",
+  "src": "img/papa/papa-blessing.jpg",
+  "thumb": "img/papa/thumb/papa-blessing.jpg",
+  "w": 457,
+  "h": 677,
+  "caption": "Bowing to Papa",
+  "original": "pappaaa.jpeg"
+ },
+ {
+  "id": "papa-sweet",
+  "section": "papa",
+  "src": "img/papa/papa-sweet.jpg",
+  "thumb": "img/papa/thumb/papa-sweet.jpg",
+  "w": 1280,
+  "h": 853,
+  "caption": "A sweet moment with Papa",
+  "original": "pappaaa z.jpeg"
+ },
+ {
+  "id": "papa-home",
+  "section": "papa",
+  "src": "img/papa/papa-home.jpg",
+  "thumb": "img/papa/thumb/papa-home.jpg",
+  "w": 960,
+  "h": 1280,
+  "caption": "Papa and his son",
+  "original": "pappaq.jpeg"
+ },
+ {
+  "id": "papa-lake",
+  "section": "papa",
+  "src": "img/papa/papa-lake.jpg",
+  "thumb": "img/papa/thumb/papa-lake.jpg",
+  "w": 411,
+  "h": 515,
+  "caption": "By the water with Papa",
+  "original": "papppa.jpeg"
+ },
+ {
+  "id": "papa-abhi",
+  "section": "papa",
+  "src": "img/papa/papa-abhi.jpg",
+  "thumb": "img/papa/thumb/papa-abhi.jpg",
+  "w": 853,
+  "h": 1280,
+  "caption": "Papa, Abhi Da and Prasad",
+  "original": "pappa n abhi.jpeg"
+ },
+ {
+  "id": "papa-hug",
+  "section": "papa",
+  "src": "img/papa/papa-hug.jpg",
+  "thumb": "img/papa/thumb/papa-hug.jpg",
+  "w": 658,
+  "h": 704,
+  "caption": "A hug for Papa",
+  "original": "pappa (2).jpeg"
+ },
+ {
+  "id": "papa-hug-2",
+  "section": "papa",
+  "src": "img/papa/papa-hug-2.jpg",
+  "thumb": "img/papa/thumb/papa-hug-2.jpg",
+  "w": 540,
+  "h": 581,
+  "caption": "The kind of hug that says everything",
+  "original": "pappa.jpeg"
+ },
+ {
+  "id": "abhi-da",
+  "section": "siblings",
+  "src": "img/siblings/abhi-da.jpg",
+  "thumb": "img/siblings/thumb/abhi-da.jpg",
+  "w": 851,
+  "h": 1280,
+  "caption": "With Abhi Da",
+  "original": "abhi da.jpeg"
+ },
+ {
+  "id": "brothers",
+  "section": "siblings",
+  "src": "img/siblings/brothers.jpg",
+  "thumb": "img/siblings/thumb/brothers.jpg",
+  "w": 1280,
+  "h": 853,
+  "caption": "The brothers",
+  "original": "borthers.jpeg"
+ },
+ {
+  "id": "nikhil",
+  "section": "siblings",
+  "src": "img/siblings/nikhil.jpg",
+  "thumb": "img/siblings/thumb/nikhil.jpg",
+  "w": 853,
+  "h": 1280,
+  "caption": "With Nikhil",
+  "original": "nikhil.jpeg"
+ },
+ {
+  "id": "om",
+  "section": "siblings",
+  "src": "img/siblings/om.jpg",
+  "thumb": "img/siblings/thumb/om.jpg",
+  "w": 853,
+  "h": 1280,
+  "caption": "With Om",
+  "original": "om.jpeg"
+ },
+ {
+  "id": "moni",
+  "section": "siblings",
+  "src": "img/siblings/moni.jpg",
+  "thumb": "img/siblings/thumb/moni.jpg",
+  "w": 1086,
+  "h": 1448,
+  "caption": "With Moni Tai",
+  "original": "moni.jpeg"
+ },
+ {
+  "id": "moni-rakhi",
+  "section": "siblings",
+  "src": "img/siblings/moni-rakhi.jpg",
+  "thumb": "img/siblings/thumb/moni-rakhi.jpg",
+  "w": 1200,
+  "h": 1600,
+  "caption": "Rakhi with Moni Tai",
+  "original": "moni (2).jpeg"
+ },
+ {
+  "id": "moni-laugh",
+  "section": "siblings",
+  "src": "img/siblings/moni-laugh.jpg",
+  "thumb": "img/siblings/thumb/moni-laugh.jpg",
+  "w": 1200,
+  "h": 1600,
+  "caption": "Laughing until it hurts",
+  "original": "moani tai.jpeg"
+ },
+ {
+  "id": "mauni",
+  "section": "siblings",
+  "src": "img/siblings/mauni.jpg",
+  "thumb": "img/siblings/thumb/mauni.jpg",
+  "w": 720,
+  "h": 1040,
+  "caption": "With Mauni Tai",
+  "original": "mauni tai.jpeg"
+ },
+ {
+  "id": "kirti-mauni",
+  "section": "siblings",
+  "src": "img/siblings/kirti-mauni.jpg",
+  "thumb": "img/siblings/thumb/kirti-mauni.jpg",
+  "w": 1280,
+  "h": 960,
+  "caption": "With Kirti and Mauni",
+  "original": "kirti manui.jpeg"
+ },
+ {
+  "id": "gaurav-moni",
+  "section": "siblings",
+  "src": "img/siblings/gaurav-moni.jpg",
+  "thumb": "img/siblings/thumb/gaurav-moni.jpg",
+  "w": 780,
+  "h": 1040,
+  "caption": "With Gaurav and Moni",
+  "original": "with gaurav and moni.jpeg"
+ },
+ {
+  "id": "all-cousins",
+  "section": "cousins",
+  "src": "img/cousins/all-cousins.jpg",
+  "thumb": "img/cousins/thumb/all-cousins.jpg",
+  "w": 948,
+  "h": 1280,
+  "caption": "The whole family, together",
+  "original": "all cousings.jpeg"
+ },
+ {
+  "id": "bf-jump",
+  "section": "friends",
+  "src": "img/friends/bf-jump.jpg",
+  "thumb": "img/friends/thumb/bf-jump.jpg",
+  "w": 451,
+  "h": 480,
+  "caption": "Jumping into life together",
+  "original": "with best frind.jpeg"
+ },
+ {
+  "id": "bf-highfive",
+  "section": "friends",
+  "src": "img/friends/bf-highfive.jpg",
+  "thumb": "img/friends/thumb/bf-highfive.jpg",
+  "w": 456,
+  "h": 571,
+  "caption": "High fives under the sky",
+  "original": "best frind.jpeg"
+ },
+ {
+  "id": "bf-stars",
+  "section": "friends",
+  "src": "img/friends/bf-stars.jpg",
+  "thumb": "img/friends/thumb/bf-stars.jpg",
+  "w": 456,
+  "h": 514,
+  "caption": "Arms open to the stars",
+  "original": "bestfrind.jpeg"
+ },
+ {
+  "id": "bf-portrait",
+  "section": "friends",
+  "src": "img/friends/bf-portrait.jpg",
+  "thumb": "img/friends/thumb/bf-portrait.jpg",
+  "w": 549,
+  "h": 772,
+  "caption": "Best friends",
+  "original": "best frnd.jpeg"
+ },
+ {
+  "id": "bf-function",
+  "section": "friends",
+  "src": "img/friends/bf-function.jpg",
+  "thumb": "img/friends/thumb/bf-function.jpg",
+  "w": 853,
+  "h": 1280,
+  "caption": "Best friends, best clothes",
+  "original": "best frindd.jpeg"
+ },
+ {
+  "id": "anchor",
+  "section": "anchoring",
+  "src": "img/anchoring/anchor.jpg",
+  "thumb": "img/anchoring/thumb/anchor.jpg",
+  "w": 613,
+  "h": 823,
+  "caption": "On stage, mic in hand",
+  "original": "anchor.jpeg"
+ },
+ {
+  "id": "autograph-1",
+  "section": "anchoring",
+  "src": "img/anchoring/autograph-1.jpg",
+  "thumb": "img/anchoring/thumb/autograph-1.jpg",
+  "w": 474,
+  "h": 549,
+  "caption": "And the little fans line up",
+  "original": "autograph.jpeg"
+ },
+ {
+  "id": "autograph-2",
+  "section": "anchoring",
+  "src": "img/anchoring/autograph-2.jpg",
+  "thumb": "img/anchoring/thumb/autograph-2.jpg",
+  "w": 484,
+  "h": 530,
+  "caption": "An autograph for a little fan",
+  "original": "autograph (2).jpeg"
+ },
+ {
+  "id": "autograph-3",
+  "section": "anchoring",
+  "src": "img/anchoring/autograph-3.jpg",
+  "thumb": "img/anchoring/thumb/autograph-3.jpg",
+  "w": 486,
+  "h": 518,
+  "caption": "One more autograph",
+  "original": "autograph (3).jpeg"
+ },
+ {
+  "id": "autograph-4",
+  "section": "anchoring",
+  "src": "img/anchoring/autograph-4.jpg",
+  "thumb": "img/anchoring/thumb/autograph-4.jpg",
+  "w": 485,
+  "h": 512,
+  "caption": "And another",
+  "original": "autograph (4).jpeg"
+ },
+ {
+  "id": "autograph-5",
+  "section": "anchoring",
+  "src": "img/anchoring/autograph-5.jpg",
+  "thumb": "img/anchoring/thumb/autograph-5.jpg",
+  "w": 482,
+  "h": 519,
+  "caption": "Nobody goes home without one",
+  "original": "autograph (5).jpeg"
+ },
+ {
+  "id": "vlogs",
+  "section": "work",
+  "src": "img/work/vlogs.jpg",
+  "thumb": "img/work/thumb/vlogs.jpg",
+  "w": 605,
+  "h": 782,
+  "caption": "Prasad Ghodake Vlogs",
+  "original": "utub.jpeg"
+ },
+ {
+  "id": "trinity",
+  "section": "work",
+  "src": "img/work/trinity.jpg",
+  "thumb": "img/work/thumb/trinity.jpg",
+  "w": 654,
+  "h": 809,
+  "caption": "Trinity College of Engineering, Pune",
+  "original": "work.jpeg"
+ },
+ {
+  "id": "college",
+  "section": "work",
+  "src": "img/work/college.jpg",
+  "thumb": "img/work/thumb/college.jpg",
+  "w": 655,
+  "h": 814,
+  "caption": "College days",
+  "original": "collage.jpeg"
+ },
+ {
+  "id": "ganu",
+  "section": "celebrations",
+  "src": "img/celebrations/ganu.jpg",
+  "thumb": "img/celebrations/thumb/ganu.jpg",
+  "w": 241,
+  "h": 319,
+  "caption": "Festival days",
+  "original": "ganu.jpeg"
+ },
+ {
+  "id": "us-favourite",
+  "section": "us",
+  "src": "img/us/us-favourite.jpg",
+  "thumb": "img/us/thumb/us-favourite.jpg",
+  "w": 876,
+  "h": 1280,
+  "caption": "My favourite picture of us",
+  "original": "fav puic of us.jpeg"
+ },
+ {
+  "id": "us-walk",
+  "section": "us",
+  "src": "img/us/us-walk.jpg",
+  "thumb": "img/us/thumb/us-walk.jpg",
+  "w": 720,
+  "h": 1280,
+  "caption": "Hand in hand",
+  "original": "US.jpeg"
+ },
+ {
+  "id": "us-night",
+  "section": "us",
+  "src": "img/us/us-night.jpg",
+  "thumb": "img/us/thumb/us-night.jpg",
+  "w": 540,
+  "h": 1040,
+  "caption": "City lights, and you",
+  "original": "usss.jpeg"
+ }
+]
